@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Museo de las Matemáticas</title>
+  <meta name="description" content="Museo moderno de las matemáticas: juegos, videos y recursos interactivos para aprender." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=9" />
+</head>
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">∑</span>
+        <span class="brand-text">Museo de las <strong>Matemáticas</strong></span>
+      </a>
+
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" class="search-icon" aria-hidden="true"><path d="M21 21l-4.3-4.3m1.8-5.2a7 7 0 11-14 0 7 7 0 0114 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="buscador" placeholder="Buscar un recurso..." aria-label="Buscar recursos" />
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== SLIDER PRINCIPAL (CARÁTULAS DESTACADAS) ===================== -->
+  <section class="hero" id="inicio" aria-label="Recursos destacados">
+    <div class="hero-slides" id="heroSlides"><!-- generado por JS --></div>
+    <div class="hero-dots" id="heroDots"></div>
+    <button class="hero-nav hero-prev" id="heroPrev" aria-label="Anterior">‹</button>
+    <button class="hero-nav hero-next" id="heroNext" aria-label="Siguiente">›</button>
+  </section>
+
+  <!-- ===================== FILTROS POR CATEGORÍA ===================== -->
+  <nav class="chips" id="chips" aria-label="Filtrar por categoría"></nav>
+
+  <!-- ===================== FILAS DE CARRUSEL ===================== -->
+  <main id="catalogo" class="catalogo"><!-- generado por JS --></main>
+
+  <p class="sin-resultados" id="sinResultados" hidden>No se encontraron recursos con ese nombre.</p>
+
+  <!-- ===================== PIE ===================== -->
+  <footer class="site-footer">
+    <p>Museo de las Matemáticas · Plataforma educativa</p>
+  </footer>
+
+  <!-- ===================== MODAL DE VIDEO ===================== -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Reproductor">
+      <button class="modal-close" data-close aria-label="Cerrar">×</button>
+      <div class="modal-video" id="modalVideo"></div>
+    </div>
+  </div>
+
+  <script src="js/contenidos.js?v=9"></script>
+  <script src="js/app.js?v=9"></script>
+</body>
+</html>
